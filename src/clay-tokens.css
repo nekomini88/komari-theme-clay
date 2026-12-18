@@ -1,0 +1,169 @@
+/* Claymorphism theme tokens — warm cream #FFF6EC + pastel peach/mint/sky/butter clay */
+:root {
+  --cl-font: "Nunito", "Quicksand", "Baloo 2", ui-rounded, "SF Pro Rounded", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+  --cl-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --cl-bg: #fff6ec;
+  --cl-card: #fffaf4;
+  --cl-card-2: #fffdf9;
+  --cl-card-inset: #ffeadd;
+  --cl-ink: #3d2b3f;
+  --cl-ink-2: #6c5568;
+  --cl-muted: #685463;
+  --cl-placeholder: #6a5666;
+  --cl-divider: rgba(96, 60, 80, 0.16);
+  --cl-ring-track: #f0dfd6;
+
+  --cl-gold: #ffb39a;
+  --cl-gold-ring: #e8795a;
+  --cl-gold-ring-soft: #ffb199;
+  --cl-gold-ink: #963b24;
+  --cl-gold-chip: #ffd6c2;
+
+  --cl-mint: #a8e3c8;
+  --cl-mint-ring: #3ea87a;
+  --cl-mint-ring-soft: #8fe0bd;
+  --cl-mint-ink: #1f6146;
+  --cl-mint-chip: #c8ead3;
+
+  --cl-lavender: #a9d8f4;
+  --cl-lavender-ring: #3b93d1;
+  --cl-lavender-ring-soft: #8fd0f5;
+  --cl-lavender-ink: #1d577f;
+  --cl-lavender-chip: #c7e3f5;
+
+  --cl-coral: #ffe08a;
+  --cl-coral-ring: #dcae32;
+  --cl-coral-ring-soft: #ffd970;
+  --cl-coral-ink: #775200;
+  --cl-coral-chip: #ffe9a8;
+
+  --cl-green: #2f9e57;
+  --cl-green-ink: #155a33;
+  --cl-green-chip: #c8ecd5;
+
+  --cl-action: #6d4fc4;
+  --cl-action-ink: #5a3fb0;
+  --cl-action-button: linear-gradient(180deg, #7456cf 0%, #5b3fb5 100%);
+  --cl-action-button-solid: #6548bf;
+  --cl-action-glow: rgba(109, 79, 196, 0.28);
+  --cl-deep-teal: #356e82;
+
+  --cl-card-edge: linear-gradient(135deg, rgba(255,255,255,.9), rgba(255,214,194,.55), rgba(199,227,245,.55), rgba(255,233,168,.55));
+  --cl-card-edge-opacity: 0.8;
+  --cl-card-halo: 0 10px 24px rgba(170, 110, 120, 0.12);
+  --cl-radius-xl: 28px;
+
+  --cl-shadow-out:
+    0 14px 28px rgba(165, 110, 125, 0.16),
+    0 4px 10px rgba(165, 110, 125, 0.08),
+    -6px -6px 14px rgba(255, 255, 255, 0.70);
+  --cl-shadow-out-sm:
+    0 8px 18px rgba(165, 110, 125, 0.13),
+    0 2px 5px rgba(165, 110, 125, 0.06),
+    -4px -4px 10px rgba(255, 255, 255, 0.65);
+  --cl-shadow-out-xs:
+    0 4px 9px rgba(165, 110, 125, 0.12),
+    -2px -2px 6px rgba(255, 255, 255, 0.60);
+  --cl-shadow-hover:
+    0 20px 38px rgba(165, 110, 125, 0.20),
+    0 6px 14px rgba(165, 110, 125, 0.09),
+    -8px -8px 18px rgba(255, 255, 255, 0.78);
+  --cl-shadow-in:
+    inset 4px 4px 10px rgba(160, 110, 130, 0.18),
+    inset -4px -4px 10px rgba(255, 255, 255, 0.85);
+  --cl-shadow-in-sm:
+    inset 2px 2px 5px rgba(160, 110, 130, 0.16),
+    inset -2px -2px 5px rgba(255, 255, 255, 0.80);
+  --cl-highlight:
+    inset 0 2px 0 rgba(255, 255, 255, 0.88),
+    inset 0 -5px 10px rgba(170, 110, 120, 0.06);
+
+  --cl-bg-glow:
+    radial-gradient(42% 48% at 94% 94%, rgba(199, 227, 245, 0.55) 0%, transparent 66%),
+    radial-gradient(38% 42% at 4% 4%, rgba(255, 214, 194, 0.55) 0%, transparent 62%),
+    radial-gradient(34% 38% at 88% 6%, rgba(255, 233, 168, 0.50) 0%, transparent 64%),
+    radial-gradient(36% 38% at 8% 92%, rgba(200, 234, 211, 0.50) 0%, transparent 64%),
+    linear-gradient(135deg, #fff6ec 0%, #fff6ec 55%, #fff6ec 100%);
+  --cl-scroll-thumb: rgba(150, 100, 130, 0.28);
+}
+
+.dark {
+  --cl-bg: #2a2028;
+  --cl-card: #352a33;
+  --cl-card-2: #3d3039;
+  --cl-card-inset: #241c22;
+  --cl-ink: #fff3ea;
+  --cl-ink-2: #d8c7d5;
+  --cl-muted: #b7a5b4;
+  --cl-placeholder: #c3b2c0;
+  --cl-divider: rgba(255, 235, 245, 0.12);
+  --cl-ring-track: #57434f;
+
+  --cl-gold-ring: #ffab8d;
+  --cl-gold-ring-soft: #ffd0bd;
+  --cl-gold-ink: #ffd2c0;
+  --cl-gold-chip: #4d2f35;
+
+  --cl-mint-ring: #62c99b;
+  --cl-mint-ring-soft: #b6ebd2;
+  --cl-mint-ink: #c4f3dd;
+  --cl-mint-chip: #233f36;
+
+  --cl-lavender-ring: #5bb2e6;
+  --cl-lavender-ring-soft: #b5dff7;
+  --cl-lavender-ink: #c8e7ff;
+  --cl-lavender-chip: #223a4c;
+
+  --cl-coral-ring: #ecc05a;
+  --cl-coral-ring-soft: #ffe29c;
+  --cl-coral-ink: #ffe6ad;
+  --cl-coral-chip: #4b3b1b;
+
+  --cl-green: #7fd492;
+  --cl-green-ink: #b3edc0;
+  --cl-green-chip: #213b28;
+
+  --cl-action: #8b72e8;
+  --cl-action-ink: #d9ceff;
+  --cl-action-button: linear-gradient(180deg, #7456cf 0%, #5b3fb5 100%);
+  --cl-action-button-solid: #6548bf;
+  --cl-action-glow: rgba(109, 79, 196, 0.36);
+  --cl-deep-teal: #3e7c92;
+
+  --cl-card-edge: linear-gradient(135deg, rgba(255,255,255,.22), rgba(255,214,194,.18), rgba(199,227,245,.18), rgba(255,233,168,.18));
+  --cl-card-edge-opacity: 0.5;
+  --cl-card-halo: 0 10px 24px rgba(0, 0, 0, 0.22);
+
+  --cl-shadow-out:
+    0 14px 28px rgba(0, 0, 0, 0.32),
+    0 4px 10px rgba(0, 0, 0, 0.18),
+    -6px -6px 14px rgba(120, 96, 112, 0.18);
+  --cl-shadow-out-sm:
+    0 8px 18px rgba(0, 0, 0, 0.26),
+    -4px -4px 10px rgba(120, 96, 112, 0.14);
+  --cl-shadow-out-xs:
+    0 4px 9px rgba(0, 0, 0, 0.22),
+    -2px -2px 6px rgba(120, 96, 112, 0.12);
+  --cl-shadow-hover:
+    0 20px 38px rgba(0, 0, 0, 0.38),
+    0 6px 14px rgba(0, 0, 0, 0.2),
+    -8px -8px 18px rgba(120, 96, 112, 0.22);
+  --cl-shadow-in:
+    inset 4px 4px 10px rgba(0, 0, 0, 0.34),
+    inset -4px -4px 10px rgba(120, 96, 112, 0.18);
+  --cl-shadow-in-sm:
+    inset 2px 2px 5px rgba(0, 0, 0, 0.3),
+    inset -2px -2px 5px rgba(120, 96, 112, 0.15);
+  --cl-highlight:
+    inset 0 2px 0 rgba(255, 255, 255, 0.12),
+    inset 0 -5px 10px rgba(0, 0, 0, 0.12);
+
+  --cl-bg-glow:
+    radial-gradient(42% 48% at 94% 94%, rgba(91, 178, 230, 0.14) 0%, transparent 66%),
+    radial-gradient(38% 42% at 4% 4%, rgba(255, 171, 141, 0.12) 0%, transparent 62%),
+    radial-gradient(34% 38% at 88% 6%, rgba(236, 192, 90, 0.10) 0%, transparent 64%),
+    radial-gradient(36% 38% at 8% 92%, rgba(98, 201, 155, 0.10) 0%, transparent 64%),
+    linear-gradient(135deg, #2a2028 0%, #2a2028 55%, #2a2028 100%);
+  --cl-scroll-thumb: rgba(255, 220, 235, 0.22);
+}

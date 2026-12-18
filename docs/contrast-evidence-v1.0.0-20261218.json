@@ -1,0 +1,261 @@
+{
+  "theme": "Clay",
+  "version": "1.0.0",
+  "date": "2026-12-18",
+  "tool": "scripts/contrast-probe.js",
+  "viewport": "1600x1000",
+  "locale": "zh-CN",
+  "appearance": "light",
+  "sweeps": 10,
+  "total_fails": 0,
+  "worst_fails": [],
+  "lowest_passing": [
+    {
+      "text": "6/6 在线",
+      "ratio": 5.07,
+      "need": 4.5,
+      "size": 11,
+      "cls": "clay-ring-sublabel"
+    },
+    {
+      "text": "833.56 GB / 5.05 TB",
+      "ratio": 5.12,
+      "need": 4.5,
+      "size": 11,
+      "cls": "clay-ring-sublabel"
+    },
+    {
+      "text": "7.88 GB / 45.47 GB",
+      "ratio": 5.23,
+      "need": 4.5,
+      "size": 11,
+      "cls": "clay-ring-sublabel"
+    },
+    {
+      "text": "137.90 GB / 19.53 TB",
+      "ratio": 5.62,
+      "need": 4.5,
+      "size": 11,
+      "cls": "clay-ring-sublabel"
+    },
+    {
+      "text": "placeholder: 搜索节点名称、地区、系统...",
+      "ratio": 5.76,
+      "need": 4.5,
+      "size": 15,
+      "cls": "::placeholder"
+    }
+  ],
+  "per_sweep": [
+    {
+      "sweep": 1,
+      "checked": 142,
+      "fails": 0,
+      "lowest": [
+        {
+          "text": "6/6 在线",
+          "ratio": 5.07,
+          "need": 4.5,
+          "size": 11,
+          "cls": "clay-ring-sublabel"
+        },
+        {
+          "text": "833.56 GB / 5.05 TB",
+          "ratio": 5.12,
+          "need": 4.5,
+          "size": 11,
+          "cls": "clay-ring-sublabel"
+        }
+      ]
+    },
+    {
+      "sweep": 2,
+      "checked": 142,
+      "fails": 0,
+      "lowest": [
+        {
+          "text": "6/6 在线",
+          "ratio": 5.07,
+          "need": 4.5,
+          "size": 11,
+          "cls": "clay-ring-sublabel"
+        },
+        {
+          "text": "833.56 GB / 5.05 TB",
+          "ratio": 5.12,
+          "need": 4.5,
+          "size": 11,
+          "cls": "clay-ring-sublabel"
+        }
+      ]
+    },
+    {
+      "sweep": 3,
+      "checked": 142,
+      "fails": 0,
+      "lowest": [
+        {
+          "text": "6/6 在线",
+          "ratio": 5.07,
+          "need": 4.5,
+          "size": 11,
+          "cls": "clay-ring-sublabel"
+        },
+        {
+          "text": "833.56 GB / 5.05 TB",
+          "ratio": 5.12,
+          "need": 4.5,
+          "size": 11,
+          "cls": "clay-ring-sublabel"
+        }
+      ]
+    },
+    {
+      "sweep": 4,
+      "checked": 142,
+      "fails": 0,
+      "lowest": [
+        {
+          "text": "6/6 在线",
+          "ratio": 5.07,
+          "need": 4.5,
+          "size": 11,
+          "cls": "clay-ring-sublabel"
+        },
+        {
+          "text": "833.56 GB / 5.05 TB",
+          "ratio": 5.12,
+          "need": 4.5,
+          "size": 11,
+          "cls": "clay-ring-sublabel"
+        }
+      ]
+    },
+    {
+      "sweep": 5,
+      "checked": 142,
+      "fails": 0,
+      "lowest": [
+        {
+          "text": "6/6 在线",
+          "ratio": 5.07,
+          "need": 4.5,
+          "size": 11,
+          "cls": "clay-ring-sublabel"
+        },
+        {
+          "text": "833.56 GB / 5.05 TB",
+          "ratio": 5.12,
+          "need": 4.5,
+          "size": 11,
+          "cls": "clay-ring-sublabel"
+        }
+      ]
+    },
+    {
+      "sweep": 6,
+      "checked": 142,
+      "fails": 0,
+      "lowest": [
+        {
+          "text": "6/6 在线",
+          "ratio": 5.07,
+          "need": 4.5,
+          "size": 11,
+          "cls": "clay-ring-sublabel"
+        },
+        {
+          "text": "833.56 GB / 5.05 TB",
+          "ratio": 5.12,
+          "need": 4.5,
+          "size": 11,
+          "cls": "clay-ring-sublabel"
+        }
+      ]
+    },
+    {
+      "sweep": 7,
+      "checked": 142,
+      "fails": 0,
+      "lowest": [
+        {
+          "text": "6/6 在线",
+          "ratio": 5.07,
+          "need": 4.5,
+          "size": 11,
+          "cls": "clay-ring-sublabel"
+        },
+        {
+          "text": "833.56 GB / 5.05 TB",
+          "ratio": 5.12,
+          "need": 4.5,
+          "size": 11,
+          "cls": "clay-ring-sublabel"
+        }
+      ]
+    },
+    {
+      "sweep": 8,
+      "checked": 142,
+      "fails": 0,
+      "lowest": [
+        {
+          "text": "6/6 在线",
+          "ratio": 5.07,
+          "need": 4.5,
+          "size": 11,
+          "cls": "clay-ring-sublabel"
+        },
+        {
+          "text": "833.56 GB / 5.05 TB",
+          "ratio": 5.12,
+          "need": 4.5,
+          "size": 11,
+          "cls": "clay-ring-sublabel"
+        }
+      ]
+    },
+    {
+      "sweep": 9,
+      "checked": 142,
+      "fails": 0,
+      "lowest": [
+        {
+          "text": "6/6 在线",
+          "ratio": 5.07,
+          "need": 4.5,
+          "size": 11,
+          "cls": "clay-ring-sublabel"
+        },
+        {
+          "text": "833.56 GB / 5.05 TB",
+          "ratio": 5.12,
+          "need": 4.5,
+          "size": 11,
+          "cls": "clay-ring-sublabel"
+        }
+      ]
+    },
+    {
+      "sweep": 10,
+      "checked": 142,
+      "fails": 0,
+      "lowest": [
+        {
+          "text": "6/6 在线",
+          "ratio": 5.07,
+          "need": 4.5,
+          "size": 11,
+          "cls": "clay-ring-sublabel"
+        },
+        {
+          "text": "833.56 GB / 5.05 TB",
+          "ratio": 5.12,
+          "need": 4.5,
+          "size": 11,
+          "cls": "clay-ring-sublabel"
+        }
+      ]
+    }
+  ]
+}
